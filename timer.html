@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="src/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Timer</title>
+</head>
+<body>
+    <button id="pause"><i class="fa-solid fa-pause"></i></button>
+    <div class="quadrante top-left">
+        <div id="esquerda">
+            <div class="stopwatch">
+                <h2 id="timer1">
+                    00:00:00:00
+                </h2>
+            </div>   
+        </div>
+    </div>
+    <div class="quadrante top-right">
+        <div id="direita">
+            <div class="stopwatch">
+                <h2 id="timer2">
+                    00:00:00:00
+                </h2>
+            </div>   
+        </div>
+    </div>
+    <div class="quadrante bottom-left">
+        <div id="cima">
+            <div class="stopwatch">
+                <h2 id="timer3">
+                    00:00:00:00
+                </h2>
+            </div>   
+        </div>
+    </div>
+    <div class="quadrante bottom-right">
+        <div id="baixo">
+            <div class="stopwatch">
+                <h2 id="timer4">
+                    00:00:00:00
+                </h2>
+            </div>   
+        </div>
+    </div>
+    <div id="actions">
+        <div id="quadrado">
+            <button id="power" action="start"><i class="fa-solid fa-play"></i></button>
+        </div>
+        <div id="vertical">
+            <button id="botaoCima"></button>
+            <button id="botaoBaixo"></button>
+        </div>
+        <div id="horizontal">
+            <button id="botaoEsquerda"></button>
+            <button id="botaoDireita"></button>
+        </div>
+    </div>
+    
+    <script src="src/javascript/script.js"></script>
+</body>
+</html>
